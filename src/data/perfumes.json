@@ -1,0 +1,273 @@
+[
+
+
+ 
+  
+  
+  {
+    "id": 1,
+    "name": "Laurence Musk",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Bold, smoky, and architectural. A commanding blend of raw leather and resinous agarwood.",
+    "is_private_blend": true,
+    "fragrance_family": "Woody",
+    "top_notes": ["Cardamom", "Saffron"],
+    "heart_notes": ["Ombre Leather", "Sichuan Pepper"],
+    "base_notes": ["Oud Wood", "Vetiver", "Amber"],
+    "image_url": "/images/private-blends/laurence-musk.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Enslave Me",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Radiant and classic. An opulent bouquet of gold-dipped jasmine with a modern, clean edge.",
+    "is_private_blend": true,
+    "fragrance_family": "Floral",
+    "top_notes": ["Mandarin", "Bergamot"],
+    "heart_notes": ["Jasmine", "Ylang-Ylang", "Damascus Rose"],
+    "base_notes": ["White Musk", "Blackberry"],
+    "image_url": "/images/private-blends/enslave-me.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Whispers Of Mauve",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Mysterious and multi-layered. Honeyed white flowers meet tart red berries on a sophisticated base.",
+    "is_private_blend": true,
+    "fragrance_family": "Floral",
+    "top_notes": ["Raspberry", "Neroli"],
+    "heart_notes": ["Orange Blossom", "Gardenia", "Red Berries"],
+    "base_notes": ["Patchouli", "Honey", "Amber"],
+    "image_url": "/images/private-blends/whispers-of-mauve.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Dark Desire",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Midnight energy. Boozy cinnamon and dates colliding with an explosion of Mediterranean citrus.",
+    "is_private_blend": true,
+    "fragrance_family": "Amber",
+    "top_notes": ["Cinnamon", "Bergamot", "Lemon"],
+    "heart_notes": ["Dates", "Praline", "Spicy Accords"],
+    "base_notes": ["Amber", "Vanilla", "Tonka Bean", "Musk"],
+    "image_url": "/images/private-blends/dark-desire.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Vanille",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "The ultimate double vanilla. Cozy, edible, and comforting with deep brown sugar undertones.",
+    "is_private_blend": true,
+    "fragrance_family": "Amber",
+    "top_notes": ["Bitter Almond", "Spicy Notes"],
+    "heart_notes": ["Vanilla Orchid", "Tonka Bean"],
+    "base_notes": ["Brown Sugar", "Amber", "Musk", "Sandalwood"],
+    "image_url": "/images/private-blends/vanille.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Inamorata",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Post-shower freshness. Crisp watery notes mixed with peony for an airy, minimalist vibe.",
+    "is_private_blend": true,
+    "fragrance_family": "Fresh",
+    "top_notes": ["Pomegranate", "Yuzu", "Grapefruit"],
+    "heart_notes": ["Peony", "Lotus", "Magnolia"],
+    "base_notes": ["Musk", "Mahogany", "Amber"],
+    "image_url": "/images/private-blends/inamorata.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Blue Hypnosis",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Eclectic and edgy. Sweet sugary top notes crashing into oceanic freshness and a leather finish.",
+    "is_private_blend": true,
+    "fragrance_family": "Fresh",
+    "top_notes": ["Sugar", "Bergamot", "Melon"],
+    "heart_notes": ["Mint", "Green Apple", "Cardamom"],
+    "base_notes": ["Leather", "Patchouli", "Amber"],
+    "image_url": "/images/private-blends/blue-hypnosis.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Edible",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Vacation in a bottle. A high-definition tropical fruit cocktail of mango, apple, and watermelon.",
+    "is_private_blend": true,
+    "fragrance_family": "Fresh",
+    "top_notes": ["Mango", "Green Apple", "Watermelon"],
+    "heart_notes": ["Pineapple", "Red Berries", "Peach"],
+    "base_notes": ["Coconut", "Sandalwood", "Sugar"],
+    "image_url": "/images/private-blends/edible.jpeg"
+  },
+  {
+    "id": 9,
+    "name": "Fearless",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Boss-level confidence. Smoky intensity of Oud softened by blackcurrant nectar and rose.",
+    "is_private_blend": true,
+    "fragrance_family": "Woody",
+    "top_notes": ["Blackcurrant", "Pear"],
+    "heart_notes": ["Rose", "Jasmine", "Oud"],
+    "base_notes": ["Patchouli", "Vanilla", "Cedarwood"],
+    "image_url": "/images/private-blends/fearless.jpeg"
+  },
+  {
+    "id": 10,
+    "name": "Pure Girl",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Playful socialite. Sticky-sweet bubblegum meets mature, clean white florals.",
+    "is_private_blend": true,
+    "fragrance_family": "Floral",
+    "top_notes": ["Strawberry", "Bubblegum", "Sicilian Mandarin"],
+    "heart_notes": ["Orange Blossom", "Jasmine", "Ginger Blossom"],
+    "base_notes": ["White Musk", "Caramel", "Tonka Bean"],
+    "image_url": "/images/private-blends/pure-girl.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Ecstasy",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Dreamy and romantic. Sparkling pear and orchid softened by a whipped-cream finish.",
+    "is_private_blend": true,
+    "fragrance_family": "Floral",
+    "top_notes": ["Wild Berries", "Pear", "Peach"],
+    "heart_notes": ["Orchid", "Jasmine", "Water Lily"],
+    "base_notes": ["Vanilla", "Whipped Cream", "Sandalwood"],
+    "image_url": "/images/private-blends/ecstasy.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Mah's Oasis",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Sunset luxury. Juicy red plum and pineapple grounded by dark, smoky resinous wood.",
+    "is_private_blend": true,
+    "fragrance_family": "Woody",
+    "top_notes": ["Plum", "Pineapple", "Mango"],
+    "heart_notes": ["Freesia", "Melon", "Saffron"],
+    "base_notes": ["Oud", "Sandalwood", "Amber"],
+    "image_url": "/images/private-blends/mahs-oasis.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Scents Of Gold",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "The high-roller. A complex blend of salty marine air, dark truffle, and earthy flint.",
+    "is_private_blend": true,
+    "fragrance_family": "Woody",
+    "top_notes": ["Orange", "Grapefruit", "Sea Salt"],
+    "heart_notes": ["Black Orchid", "Spices", "Black Pepper"],
+    "base_notes": ["Flint", "Vetiver", "Patchouli", "Mexican Chocolate"],
+    "image_url": "/images/private-blends/scents-of-gold.jpeg"
+  },
+  {
+    "id": 14,
+    "name": "No One Else",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Uniquely familiar. Burnt sugar and saffron meet clean citrus and sophisticated wood.",
+    "is_private_blend": true,
+    "fragrance_family": "Amber",
+    "top_notes": ["Saffron", "Jasmine", "Citrus"],
+    "heart_notes": ["Amberwood", "Ambergris"],
+    "base_notes": ["Fir Resin", "Cedar", "Musk"],
+    "image_url": "/images/private-blends/no-one-else.jpeg"
+  },
+  
+  {
+    "id": 15,
+    "name": "Monarch Ace",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "A commanding fusion of masculine edge and feminine allure. Icy mint and ginger meet the romantic pulse of raspberry and blackcurrant.",
+    "is_private_blend": true,
+    "fragrance_family": "Fresh",
+    "top_notes": ["Mint", "Ginger", "Pear Leaf", "Bergamot"],
+    "heart_notes": ["Raspberry", "Jasmine Tea", "Lavender", "Rose"],
+    "base_notes": ["Bourbon Vanilla", "Cedar", "Musk", "Patchouli"],
+    "image_url": "/images/private-blends/monarch-ace.jpeg"
+  },
+  {
+    "id": 16,
+    "name": "Sceptre Code",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "The ultimate gourmand-metallic hybrid. Sparkling aldehydes and citrus settle into a creamy, honeyed tobacco and vanilla embrace.",
+    "is_private_blend": true,
+    "fragrance_family": "Amber",
+    "top_notes": ["Citron", "Aldehydes", "Bergamot", "Mint"],
+    "heart_notes": ["Caramel", "Ginger", "Neroli", "Cinnamon"],
+    "base_notes": ["Honey", "Vanilla", "Tobacco", "Ambroxan"],
+    "image_url": "/images/private-blends/sceptre-code.jpeg"
+  },
+  {
+    "id": 17,
+    "name": "Wink",
+    "description": "Playful and flirtatious. Sweet marshmallow and sour cherry are grounded by a sophisticated trail of exquisite musk and white woods.",
+    "is_private_blend": true,
+    "brand": "RENCE BULTS Private Blend",
+    "fragrance_family": "Floral",
+    "top_notes": ["Sour Cherry", "Raspberry", "Peach"],
+    "heart_notes": ["Marshmallow", "Tuberose", "White Jasmine", "Vanilla"],
+    "base_notes": ["Musk", "Sandalwood", "Ambergris"],
+    "image_url": "/images/private-blends/wink.jpeg"
+  },
+  {
+    "id": 18,
+    "name": "Golden Rose Cherry",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "A decadent gourmand masterpiece. Honey-soaked roses and wild berries layered over a creamy chocolate and cotton candy base.",
+    "is_private_blend": true,
+    "fragrance_family": "Amber",
+    "top_notes": ["Black Cherry", "Wild Berries", "Pear"],
+    "heart_notes": ["Rose", "Cotton Candy", "Apple Blossom"],
+    "base_notes": ["Vanilla", "Honey", "Chocolate", "Amber"],
+    "image_url": "/images/private-blends/golden-rose-cherry.jpeg"
+  },
+  {
+    "id": 19,
+    "name": "Aura Blossom",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Crisp mountain air meets tropical sweetness. Zesty blood orange and green tea harmonize with creamy coconut and sandalwood.",
+    "is_private_blend": true,
+    "fragrance_family": "Fresh",
+    "top_notes": ["Blood Orange", "Bergamot", "Mandarin"],
+    "heart_notes": ["Green Tea", "Blackcurrant", "Magnolia", "Coconut"],
+    "base_notes": ["Sandalwood", "Musk", "Vanilla Absolute"],
+    "image_url": "/images/private-blends/aura-blossom.jpeg"
+  },
+  {
+    "id": 20,
+    "name": "Felony",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "Boldly seductive and dangerously sweet. Spicy black pepper and salted vanilla collide with dark cocoa and tuberose.",
+    "is_private_blend": true,
+    "fragrance_family": "Amber",
+    "top_notes": ["Black Pepper", "Bergamot", "Peach"],
+    "heart_notes": ["Salted Vanilla", "Tuberose", "Jasmine", "Sage"],
+    "base_notes": ["Cocoa", "Tonka Bean", "Amber", "Sandalwood"],
+    "image_url": "/images/private-blends/felony.jpeg"
+  },
+  {
+    "id": 21,
+    "name": "Intense",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "A high-contrast powerhouse. The smoky, spicy depth of tobacco and cinnamon brightened by a sharp marine and citrus breeze.",
+    "is_private_blend": true,
+    "fragrance_family": "Woody",
+    "top_notes": ["Cinnamon", "Lime", "Apple", "Bergamot"],
+    "heart_notes": ["Tobacco", "Sea Notes", "Patchouli", "Rose"],
+    "base_notes": ["Oud", "Madagascar Vanilla", "Musk", "Cedar"],
+    "image_url": "/images/private-blends/intense.jpg"
+  },
+  {
+    "id": 22,
+    "name": "La Luxe Belle",
+    "brand": "RENCE BULTS Private Blend",
+    "description": "The ultimate vacation in a bottle. Elegant florals and creamy coconut topped with a whimsical, nutty pistachio gelato.",
+    "is_private_blend": true,
+    "fragrance_family": "Floral",
+    "top_notes": ["Pistachio", "Magnolia", "Mandarin", "Coconut Milk"],
+    "heart_notes": ["Lily of the Valley", "Bulgarian Rose", "Peony"],
+    "base_notes": ["Whipped Cream", "Cotton Candy", "Sandalwood", "Amber"],
+    "image_url": "/images/private-blends/la-luxe-belle.jpeg"
+  }
+
+]
